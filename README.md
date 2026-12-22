@@ -10,7 +10,7 @@ Aplicativo para Windows que funciona **100% offline**, com os dados guardados no
 [![Versão](https://img.shields.io/github/v/release/Gui0ffx/ReqControl?label=vers%C3%A3o&color=5B6370)](https://github.com/Gui0ffx/ReqControl/releases/latest)
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-3B4250?logo=windows&logoColor=white)
 ![Offline](https://img.shields.io/badge/funciona-sem%20internet-0B7A4B)
-![Testes](https://img.shields.io/badge/testes-192%20aprovados-0B7A4B)
+![Testes](https://img.shields.io/badge/testes-299%20aprovados-0B7A4B)
 
 <br>
 
@@ -22,7 +22,7 @@ Aplicativo para Windows que funciona **100% offline**, com os dados guardados no
 
 <br><br>
 
-<img src="docs/img/2.0/dashboard.png" alt="Painel do ReqControl: totais, itens que precisam de atenção, evolução das requisições e categorias" width="900">
+<img src="docs/img/2.0/dashboard.png" alt="Painel do ReqControl com a barra azul no topo: totais, itens que precisam de atenção, evolução das requisições e categorias" width="900">
 
 </div>
 
@@ -53,6 +53,10 @@ original para você conferir** antes de gravar. Nada é registrado sem a sua con
 ### 🔎 Catálogo de materiais
 Digite o código ou o nome e escolha com <kbd>Tab</kbd>. Código que não existe no catálogo é recusado.
 
+### 🏷️ Categorias
+O administrador cria, renomeia e desativa as categorias das RCs em **Configurações → Categorias**. Categoria desativada
+sai da lista das RCs novas sem mudar as antigas.
+
 </td>
 <td width="50%" valign="top">
 
@@ -76,8 +80,10 @@ silenciosa desde a 2.0.6.)*
 ### 🔁 Traz os dados da 1.2.6
 Na primeira abertura, as RCs, itens, movimentações e o histórico da 1.2.6 são importados, com conferência e relatório.
 
-### 🌑 Visual novo
-Tema escuro, tela cheia e barra de título própria. Tudo em português.
+### 🎨 Visual novo
+Barra azul no topo com o menu, telas no formato **planilha** (filtros à esquerda, tabela densa e a ação principal no
+rodapé) e tema **claro ou escuro**: no botão com as suas iniciais, escolha Claro, Escuro ou Igual ao Windows. Tudo em
+português.
 
 </td>
 </tr>
@@ -87,7 +93,7 @@ Tema escuro, tela cheia e barra de título própria. Tudo em português.
 
 <table>
 <tr>
-<td align="center"><img src="docs/img/2.0/requisicoes.png" alt="Lista de requisições com uma RC expandida mostrando os itens"><br><sub><b>Requisições</b>: o material na lista e a RC aberta com itens, entrega e situação</sub></td>
+<td align="center"><img src="docs/img/2.0/requisicoes.png" alt="Lista de requisições com filtros à esquerda e uma RC aberta mostrando os itens"><br><sub><b>Requisições</b>: filtros à esquerda e a RC aberta embaixo, com itens, entrega e situação</sub></td>
 <td align="center"><img src="docs/img/2.0/nova-rc.png" alt="Formulário de nova requisição de compra"><br><sub><b>Nova RC</b>: campos obrigatórios com asterisco</sub></td>
 </tr>
 <tr>
@@ -96,7 +102,10 @@ Tema escuro, tela cheia e barra de título própria. Tudo em português.
 </tr>
 <tr>
 <td align="center"><img src="docs/img/2.0/relatorios.png" alt="Relatório de itens pendentes com os dias de espera coloridos"><br><sub><b>Relatórios</b>: o que falta entregar, do mais antigo</sub></td>
-<td align="center"><img src="docs/img/2.0/configuracoes.png" alt="Configurações com a lista de usuários e perfis"><br><sub><b>Configurações</b>: usuários, empresa e cópias</sub></td>
+<td align="center"><img src="docs/img/2.0/configuracoes.png" alt="Configurações com a lista de categorias e o botão Nova categoria"><br><sub><b>Configurações</b>: usuários, categorias, empresa e cópias</sub></td>
+</tr>
+<tr>
+<td colspan="2" align="center"><img src="docs/img/2.0/dashboard-escuro.png" alt="Painel do ReqControl no tema escuro" width="70%"><br><sub><b>Tema escuro</b>: escolha no botão com as suas iniciais</sub></td>
 </tr>
 </table>
 
@@ -106,7 +115,7 @@ Tema escuro, tela cheia e barra de título própria. Tudo em português.
 
 Na [**página de downloads**](https://github.com/Gui0ffx/ReqControl/releases/latest), baixe o instalador:
 
-- **`ReqControl-Instalador-2.0.8.exe`**: instala para o seu usuário (sem pedir administrador), com atalho no menu
+- **`ReqControl-Instalador-2.0.9.exe`**: instala para o seu usuário (sem pedir administrador), com atalho no menu
   Iniciar, opção de atalho na área de trabalho e desinstalador. Traz também o `ReqControl-Ferramentas.exe`.
   Se a **1.2.6** ("Controle de RCs") estiver instalada, ela é **substituída** (as suas RCs ficam e são importadas).
 
@@ -206,13 +215,14 @@ Abra a RC e clique em **Imprimir**: o PDF A4 abre no visualizador de PDF do Wind
 ## 🛠️ Feito com
 
 Python (FastAPI, SQLAlchemy, Alembic, Pydantic) · SQLite · React + TypeScript · pywebview + WebView2 · PyInstaller.
-151 testes do sistema e 41 testes de tela, todos com dados fictícios.
+231 testes do sistema e 68 testes de tela, todos com dados fictícios.
 
 ## 📜 Versões
 
 | Versão | Situação |
 |---|---|
-| [2.0.8](https://github.com/Gui0ffx/ReqControl/releases/tag/v2.0.8) | **atual**: PDF lê só a QT.PED (pedida); relatório de pendências sem quebra em 1366 x 768 |
+| [2.0.9](https://github.com/Gui0ffx/ReqControl/releases/tag/v2.0.9) | **atual**: visual novo (barra azul, telas em planilha, tema claro e escuro), categorias criadas pelo administrador, leitor de PDF com "TOTAL" no material e linha ESTOQUE ignorada |
+| [2.0.8](https://github.com/Gui0ffx/ReqControl/releases/tag/v2.0.8) | PDF lê só a QT.PED (pedida); relatório de pendências sem quebra em 1366 x 768 |
 | [2.0.7](https://github.com/Gui0ffx/ReqControl/releases/tag/v2.0.7) | importação de RCs com várias páginas (todos os itens, sem rodapé misturado, data certa) |
 | [2.0.6](https://github.com/Gui0ffx/ReqControl/releases/tag/v2.0.6) | painel com "Precisa de atenção", cores de status consistentes, material na lista e atualização silenciosa |
 | [2.0.5](https://github.com/Gui0ffx/ReqControl/releases/tag/v2.0.5) | corrige a quantidade dos itens ao importar PDF e a categoria na edição; sem versão portátil |
